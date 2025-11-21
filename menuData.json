@@ -1,0 +1,156 @@
+
+
+{
+  "first": {
+    "id": "167119",
+    "name": "Uma Parlour - Pure Veg",
+    "cuisines": ["South Indian"],
+    "menuItems": [
+      {"id":"167119_m1","name":"Masala Dosa","price":110,"category":"Mains","isVegetarian":true,"description":"Crispy dosa stuffed with spiced potato, served with sambar & chutney.","image":"https://vismaifood.com/storage/app/uploads/public/8b4/19e/427/thumb__1200_0_0_0_auto.jpg","available":true},
+      {"id":"167119_m2","name":"Plain Dosa","price":70,"category":"Mains","isVegetarian":true,"description":"Classic thin dosa, served with sambar and coconut chutney.","image":"https://www.awesomecuisine.com/wp-content/uploads/2009/06/Plain-Dosa.jpg","available":true},
+      {"id":"167119_m3","name":"Idli (2 pcs)","price":60,"category":"Starters","isVegetarian":true,"description":"Soft steamed idlis with sambar and chutney.","image":"https://madhurasrecipe.com/wp-content/uploads/2023/01/Ration-Rice-Idli-Featured.jpg","available":true},
+      {"id":"167119_m4","name":"Medu Vada (2 pcs)","price":75,"category":"Starters","isVegetarian":true,"description":"Crispy lentil vadas, served with sambar.","image":"https://madhurasrecipe.com/wp-content/uploads/2020/10/Medu-Vada-Marathi-Recipe-feature.jpg","available":true},
+      {"id":"167119_m5","name":"Ghee Roast Dosa","price":140,"category":"Mains","isVegetarian":true,"description":"Dosa roasted in ghee, rich and flavourful.","image":"https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/7396ff0fa7b4c02a2e5d06db9e4e6bce","available":true},
+      {"id":"167119_m6","name":"Coconut Rice","price":120,"category":"Sides","isVegetarian":true,"description":"Fragrant rice cooked with fresh coconut and mild spices.","image":"https://www.blog.123coimbatore.com/uploads/ckeditor-files/coconut-milk-recipe.jpg","available":true},
+      {"id":"167119_m7","name":"Sambar Rice","price":100,"category":"Mains","isVegetarian":true,"description":"Comforting sambar mixed with steamed rice.","image":"https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/ujqf5y0odomuusbx9b7j","available":true},
+      {"id":"167119_m8","name":"Kesari Bath","price":70,"category":"Desserts","isVegetarian":true,"description":"Sweet semolina dessert with ghee and nuts.","image":"https://upload.wikimedia.org/wikipedia/commons/9/92/KEsari_baat.jpg","available":true},
+      {"id":"167119_m9","name":"Filter Coffee","price":45,"category":"Beverages","isVegetarian":true,"description":"Traditional South Indian filter coffee.","image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6ONZ6GMjvbk-U0ulDTvTz9O36Ni_5YUbViQ&s","available":true},
+      {"id":"167119_m10","name":"Rava Upma","price":85,"category":"Breakfast","isVegetarian":true,"description":"Savory semolina porridge tempered with mustard and curry leaves.","image":"https://d1uz88p17r663j.cloudfront.net/original/ba32df908435796279e3d79f0d5fbdc1_Rava_Upma_-_Twist.jpg","available":true},
+      {"id":"167119_m11","name":"Pongal","price":95,"category":"Mains","isVegetarian":true,"description":"Comforting pongal with ghee and pepper.","image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZL-s0Ns8UXDp6bWNU5ARYjeMT95ONd2B4iw&s","available":true},
+      {"id":"167119_m12","name":"Curd Rice","price":80,"category":"Sides","isVegetarian":true,"description":"Cool curd rice tempered with mustard and curry leaves.","image":"https://c.ndtvimg.com/2023-12/9r0mgf1_curd-rice_625x300_28_December_23.jpg?im=FaceCrop,algorithm=dnn,width=1200,height=675","available":true}
+ ]
+  },
+  "second": {
+    "id": "65983",
+    "name": "New Ram Sai",
+    "cuisines": ["Chinese","Tandoor","Indian","South Indian","Biryani"],
+    "menuItems": [
+      {"id":"65983_m1","name":"Chicken Biryani","price":220,"category":"Mains","isVegetarian":false,"description":"Aromatic chicken biryani served with raita.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/6b893f8f3445f38b465419eb75e557f4","available":true},
+      {"id":"65983_m2","name":"Veg Fried Rice","price":120,"category":"Mains","isVegetarian":true,"description":"Wok-fried rice with mixed vegetables.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/dn9jh5cgx2jpqhtbdmdg","available":true},
+      {"id":"65983_m3","name":"Paneer Tikka","price":180,"category":"Starters","isVegetarian":true,"description":"Tandoor-roasted paneer cubes with spices.","image": "https://static.toiimg.com/thumb/msid-68721051,width-400,resizemode-4/68721051.jpg","available":true},
+      {"id":"65983_m4","name":"Chicken Tandoori","price":260,"category":"Mains","isVegetarian":false,"description":"Marinated chicken cooked in tandoor.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/RX_THUMBNAIL/IMAGES/VENDOR/2024/9/24/919cfd51-2e4f-432b-bcba-fe738308546b_962103.jpg","available":true},
+      {"id":"65983_m5","name":"Gobi Manchurian","price":150,"category":"Starters","isVegetarian":true,"description":"Crispy cauliflower tossed in schezwan sauce.","image": "https://i.pinimg.com/736x/bc/0d/d0/bc0dd0f488895b82c44ec726a271c66b.jpg","available":true},
+      {"id":"65983_m6","name":"Butter Naan","price":40,"category":"Sides","isVegetarian":true,"description":"Soft naan brushed with butter.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/nbzcuqpv6y9p3fjtrlkm","available":true},
+      {"id":"65983_m7","name":"Dal Tadka","price":140,"category":"Mains","isVegetarian":true,"description":"Yellow dal tempered with garlic and cumin.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/ydmhfhhbvwdbxxkad0rt","available":true},
+      {"id":"65983_m8","name":"Egg Fried Rice","price":140,"category":"Mains","isVegetarian":false,"description":"Classic egg fried rice with veggies.","image": "https://usercontent.one/wp/www.moley.com/wp-content/uploads/2025/02/egg-fried-rice-400x300.webp?media=1762280372","available":true},
+      {"id":"65983_m9","name":"Veg Manchurian Gravy","price":160,"category":"Mains","isVegetarian":true,"description":"Manchurian balls in savory Indo-Chinese gravy.","image": "https://simplytadka.com/wp-content/uploads/2013/04/veg-manchurian-gravy-1-800x600.jpg","available":true},
+      {"id":"65983_m10","name":"Raita","price":50,"category":"Sides","isVegetarian":true,"description":"Cooling yogurt with cucumber and spices.","image": "https://i.timesnowhindi.com/stories/raita_recipe.jpg?tr=w-400,h-300,fo-auto","available":true},
+      {"id":"65983_m11","name":"Gulab Jamun","price":60,"category":"Desserts","isVegetarian":true,"description":"Soft syrupy milk dumplings.","image": "https://marhabacfk.com/wp-content/uploads/2023/07/blob_637562833277367380.png","available":true},
+      {"id":"65983_m12","name":"Masala Dosa","price":110,"category":"Mains","isVegetarian":true,"description":"South Indian dosa with potato masala.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/pnhiejw6au4kjzwfdx8t","available":true}
+    ]
+  },
+  "third": {
+    "id": "70469",
+    "name": "Hotel Prabha Veg Restaurant",
+    "cuisines": ["South Indian"],
+    "menuItems": [
+      {"id":"70469_m1","name":"Masala Dosa","price":115,"category":"Mains","isVegetarian":true,"description":"Signature dosa with spiced potato filling.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/pnhiejw6au4kjzwfdx8t","available":true},
+      {"id":"70469_m2","name":"Idli (2 pcs)","price":55,"category":"Starters","isVegetarian":true,"description":"Steamed idlis served with sambar.","image": "https://madhurasrecipe.com/wp-content/uploads/2023/01/Ration-Rice-Idli-Featured.jpg","available":true},
+      {"id":"70469_m3","name":"Medu Vada (2 pcs)","price":75,"category":"Starters","isVegetarian":true,"description":"Crispy vadas with sambar and chutney.","image": "https://madhurasrecipe.com/wp-content/uploads/2020/10/Medu-Vada-Marathi-Recipe-feature.jpg","available":true},
+      {"id":"70469_m4","name":"Veg Biryani","price":160,"category":"Mains","isVegetarian":true,"description":"Fluffy vegetable biryani with spices.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/RX_THUMBNAIL/IMAGES/VENDOR/2024/6/20/b67ca727-d9ba-46bf-aab7-d0cea6229c5a_784288sss.jpg","available":true},
+      {"id":"70469_m5","name":"Coconut Chutney Platter","price":45,"category":"Sides","isVegetarian":true,"description":"Fresh coconut chutney and sambar side.","image": "https://www.shutterstock.com/image-photo/indian-food-chutney-coconut-bowl-600nw-1750902242.jpg","available":true},
+      {"id":"70469_m6","name":"Pongal","price":95,"category":"Mains","isVegetarian":true,"description":"Comforting pongal with ghee.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZL-s0Ns8UXDp6bWNU5ARYjeMT95ONd2B4iw&s","available":true},
+      {"id":"70469_m7","name":"Curd Rice","price":80,"category":"Sides","isVegetarian":true,"description":"Homely curd rice tempered with mustard.","image": "https://c.ndtvimg.com/2023-12/9r0mgf1_curd-rice_625x300_28_December_23.jpg?im=FaceCrop,algorithm=dnn,width=1200,height=675","available":true},
+      {"id":"70469_m8","name":"Kesari Bath","price":70,"category":"Desserts","isVegetarian":true,"description":"Sweet semolina dessert with ghee.","image": "https://upload.wikimedia.org/wikipedia/commons/9/92/KEsari_baat.jpg","available":true},
+      {"id":"70469_m9","name":"Filter Coffee","price":45,"category":"Beverages","isVegetarian":true,"description":"Classic South Indian filter coffee.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6ONZ6GMjvbk-U0ulDTvTz9O36Ni_5YUbViQ&s","available":true},
+      {"id":"70469_m10","name":"Rava Dosa","price":130,"category":"Mains","isVegetarian":true,"description":"Crispy rava dosa served with chutney.","image": "https://anjupoddar.indiearts.in/wp-content/uploads/sites/38/2014/11/Rava-Dosa.jpg","available":true},
+      {"id":"70469_m11","name":"Masala Vadai","price":60,"category":"Starters","isVegetarian":true,"description":"Spiced lentil fritters.","image": "https://bangaloremirror.indiatimes.com/thumb/71237793.cms?resizemode=4&width=400","available":true},
+      {"id":"70469_m12","name":"Bhaji & Idli Combo","price":140,"category":"Mains","isVegetarian":true,"description":"Combo of idli with vegetable bhaji.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/codz3ksjyityjgw4nppj","available":true}
+    ]
+  },
+  "fourth": {
+    "id": "928361",
+    "name": "Tazza Ruchi Godharolla Tiffins And Meals",
+    "cuisines": ["South Indian","Indian"],
+    "menuItems": [
+      {"id":"928361_m1","name":"Thali","price":180,"category":"Mains","isVegetarian":true,"description":"Mixed tiffin thali with rice, sambar, veg curry, and sides.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/nkoos7btwsv3epsrtj0g","available":true},
+      {"id":"928361_m2","name":"Plain Dosa","price":70,"category":"Mains","isVegetarian":true,"description":"Classic dosa with chutney and sambar.","image": "https://www.awesomecuisine.com/wp-content/uploads/2009/06/Plain-Dosa.jpg","available":true},
+      {"id":"928361_m3","name":"Masala Dosa","price":110,"category":"Mains","isVegetarian":true,"description":"Dosa stuffed with potato masala.","image": "https://vismaifood.com/storage/app/uploads/public/8b4/19e/427/thumb__1200_0_0_0_auto.jpg","available":true},
+      {"id":"928361_m4","name":"Idli (2 pcs)","price":60,"category":"Starters","isVegetarian":true,"description":"Steamed idlis with sambar.","image": "https://madhurasrecipe.com/wp-content/uploads/2023/01/Ration-Rice-Idli-Featured.jpg","available":true},
+      {"id":"928361_m5","name":"Veg Meals (Plate)","price":150,"category":"Mains","isVegetarian":true,"description":"Daily veg meals plate with rice and sides.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/d2b3bd562cdd433230fbd5cc305e3d65","available":true},
+      {"id":"928361_m6","name":"Upma","price":80,"category":"Breakfast","isVegetarian":true,"description":"Semolina upma with tempered spices.","image": "https://www.awesomecuisine.com/content_images/1/instant_upma.jpg","available":true},
+      {"id":"928361_m7","name":"Rava Kesari","price":70,"category":"Desserts","isVegetarian":true,"description":"Sweet semolina dessert.","image": "https://i.pinimg.com/474x/23/6a/c0/236ac0f01d162b1952519657a55f4a5f.jpg","available":true},
+      {"id":"928361_m8","name":"Sambar Vada","price":85,"category":"Starters","isVegetarian":true,"description":"Vada served with sambar and chutney.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoTBYCB73UIGaSYkvhjYUkxTIwPIuAwrZRwg&s","available":true},
+      {"id":"928361_m9","name":"Curd Rice","price":80,"category":"Sides","isVegetarian":true,"description":"Cooling curd rice.","image": "https://c.ndtvimg.com/2023-12/9r0mgf1_curd-rice_625x300_28_December_23.jpg?im=FaceCrop,algorithm=dnn,width=1200,height=675","available":true},
+      {"id":"928361_m10","name":"Filter Coffee","price":45,"category":"Beverages","isVegetarian":true,"description":"Fresh filter coffee.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6ONZ6GMjvbk-U0ulDTvTz9O36Ni_5YUbViQ&s","available":true},
+      {"id":"928361_m11","name":"Chapati & Veg Curry","price":120,"category":"Mains","isVegetarian":true,"description":"Soft chapati served with seasonal veg curry.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/q3mstt65m2yxajq9wirc","available":true},
+      {"id":"928361_m12","name":"Sweet Pongal","price":95,"category":"Desserts","isVegetarian":true,"description":"Traditional sweet pongal with jaggery.","image": "https://static.toiimg.com/thumb/msid-67527982,width-400,resizemode-4/67527982.jpg","available":true}
+    ]
+  },
+  "fifth": {
+    "id": "298958",
+    "name": "Mr.IDLY",
+    "cuisines": ["South Indian"],
+    "menuItems": [
+      {"id":"298958_m1","name":"Idli (3 pcs)","price":85,"category":"Starters","isVegetarian":true,"description":"Soft idlis served with special chutney.","image": "https://madhurasrecipe.com/wp-content/uploads/2023/01/Ration-Rice-Idli-Featured.jpg","available":true},
+      {"id":"298958_m2","name":"Masala Idli","price":95,"category":"Starters","isVegetarian":true,"description":"Idlis tossed with spicy masala.","image": "https://madhurasrecipe.com/wp-content/uploads/2023/01/Ration-Rice-Idli-Featured.jpg","available":true},
+      {"id":"298958_m3","name":"Plain Dosa","price":65,"category":"Mains","isVegetarian":true,"description":"Crispy dosa with chutney.","image": "https://www.awesomecuisine.com/wp-content/uploads/2009/06/Plain-Dosa.jpg","available":true},
+      {"id":"298958_m4","name":"Masala Dosa","price":110,"category":"Mains","isVegetarian":true,"description":"Dosa with potato masala.","image": "https://vismaifood.com/storage/app/uploads/public/8b4/19e/427/thumb__1200_0_0_0_auto.jpg","available":true},
+      {"id":"298958_m5","name":"Medu Vada","price":75,"category":"Starters","isVegetarian":true,"description":"Crispy medu vada with sambar.","image": "https://madhurasrecipe.com/wp-content/uploads/2020/10/Medu-Vada-Marathi-Recipe-feature.jpg","available":true},
+      {"id":"298958_m6","name":"Pongal","price":95,"category":"Mains","isVegetarian":true,"description":"Savory pongal with ghee.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZL-s0Ns8UXDp6bWNU5ARYjeMT95ONd2B4iw&s","available":true},
+      {"id":"298958_m7","name":"Idli Sambar Combo","price":110,"category":"Mains","isVegetarian":true,"description":"Idli served with generous sambar portion.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5Rt412_HhoOYNz85CCk7Rt0MYcMambcsLbQ&s","available":true},
+      {"id":"298958_m8","name":"Filter Coffee","price":40,"category":"Beverages","isVegetarian":true,"description":"Strong filter coffee.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6ONZ6GMjvbk-U0ulDTvTz9O36Ni_5YUbViQ&s","available":true},
+      {"id":"298958_m9","name":"Kesari","price":60,"category":"Desserts","isVegetarian":true,"description":"Sweet semolina dessert.","image": "https://dosaikal.com/wp-content/uploads/2012/07/img_8461.jpg?w=400&h=318","available":true},
+      {"id":"298958_m10","name":"Coconut Chutney","price":30,"category":"Sides","isVegetarian":true,"description":"Fresh coconut chutney.","image": "https://www.shutterstock.com/image-photo/indian-food-chutney-coconut-bowl-600nw-1750902242.jpg","available":true},
+      {"id":"298958_m11","name":"Rava Dosa","price":130,"category":"Mains","isVegetarian":true,"description":"Crispy rava dosa with chutney.","image": "https://anjupoddar.indiearts.in/wp-content/uploads/sites/38/2014/11/Rava-Dosa.jpg","available":true},
+      {"id":"298958_m12","name":"Curd Rice","price":70,"category":"Sides","isVegetarian":true,"description":"Comforting curd rice.","image": "https://c.ndtvimg.com/2023-12/9r0mgf1_curd-rice_625x300_28_December_23.jpg?im=FaceCrop,algorithm=dnn,width=1200,height=675","available":true}
+    ]
+  },
+  "sixth": {
+    "id": "937195",
+    "name": "Dinesh Tiffen Center",
+    "cuisines": ["Chinese","Biryani","South Indian","Indian"],
+    "menuItems": [
+      {"id":"937195_m1","name":"Veg Biryani","price":160,"category":"Mains","isVegetarian":true,"description":"Aromatic veg biryani with raita.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/RX_THUMBNAIL/IMAGES/VENDOR/2025/6/5/08df8277-58ec-4d0d-82e4-ebe4e433e5bd_1113009.jpg","available":true},
+      {"id":"937195_m2","name":"Chicken Biryani","price":230,"category":"Mains","isVegetarian":false,"description":"Flavorful chicken biryani.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/75528448954de2121ba5d8fd513a0405","available":true},
+      {"id":"937195_m3","name":"Veg Fried Rice","price":120,"category":"Mains","isVegetarian":true,"description":"Stir-fried rice with mixed veggies.","image": "https://i.ytimg.com/vi/2y-g-eNFzoI/hqdefault.jpg","available":true},
+      {"id":"937195_m4","name":"Gobi 65","price":150,"category":"Starters","isVegetarian":true,"description":"Crispy cauliflower with spicy coating.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/r3ui1fhvrl5x0pbi5xot","available":true},
+      {"id":"937195_m5","name":"Paneer Butter Masala","price":190,"category":"Mains","isVegetarian":true,"description":"Creamy paneer curry.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/acczl2n7q1c7npmgbfqp","available":true},
+      {"id":"937195_m6","name":"Egg Noodles","price":140,"category":"Mains","isVegetarian":false,"description":"Hakka-style egg noodles.","image": "https://www.kolkatagiftsonline.com/pic/GG06000.jpg","available":true},
+      {"id":"937195_m7","name":"Chicken 65","price":200,"category":"Starters","isVegetarian":false,"description":"Spicy fried chicken starter.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/edee866e223f3a27d57cc735624a54d8","available":true},
+      {"id":"937195_m8","name":"Raita","price":50,"category":"Sides","isVegetarian":true,"description":"Cooling yogurt accompaniment.","image": "https://static.toiimg.com/thumb/msid-51597629,width-400,resizemode-4/51597629.jpg","available":true},
+      {"id":"937195_m9","name":"Butter Naan","price":40,"category":"Sides","isVegetarian":true,"description":"Soft naan with butter.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/y8v9o7dcap9y2xkfhlvv","available":true},
+      {"id":"937195_m10","name":"Schezwan Fried Rice","price":160,"category":"Mains","isVegetarian":true,"description":"Spicy schezwan-flavor fried rice.","image": "https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_960,w_960//InstamartAssets/2/schezwan_fried_rice.webp?updatedAt=1730797766608","available":true},
+      {"id":"937195_m11","name":"Gulab Jamun","price":65,"category":"Desserts","isVegetarian":true,"description":"Sweet syrupy dumplings.","image": "https://5.imimg.com/data5/NJ/RG/MY-42252060/special-gulab-jamauns-500x500.jpg","available":true},
+      {"id":"937195_m12","name":"Veg Manchurian","price":150,"category":"Mains","isVegetarian":true,"description":"Manchurian balls in savory gravy.","image": "https://i.ytimg.com/vi/LlB-jU55GwY/hqdefault.jpg","available":true}
+    ]
+  },
+  "seventh": {
+    "id": "141529",
+    "name": "Ramachandra Parlour",
+    "cuisines": ["South Indian"],
+    "menuItems": [
+      {"id":"141529_m1","name":"Special Dosa","price":120,"category":"Mains","isVegetarian":true,"description":"Signature dosa with special masala.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/jfbw36qni9yqxufklold","available":true},
+      {"id":"141529_m2","name":"Idli (2 pcs)","price":60,"category":"Starters","isVegetarian":true,"description":"Steamed idlis with sambar.","image": "https://madhurasrecipe.com/wp-content/uploads/2023/01/Ration-Rice-Idli-Featured.jpg","available":true},
+      {"id":"141529_m3","name":"Medu Vada","price":75,"category":"Starters","isVegetarian":true,"description":"Crispy vada with sambar.","image": "https://madhurasrecipe.com/wp-content/uploads/2020/10/Medu-Vada-Marathi-Recipe-feature.jpg","available":true},
+      {"id":"141529_m4","name":"Pesarattu","price":95,"category":"Mains","isVegetarian":true,"description":"Green moong dosa with upma.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUzzAoF3jcX0B1OYhEvRFK3eMC1m90zUFaKQ&s","available":true},
+      {"id":"141529_m5","name":"Curd Rice","price":80,"category":"Sides","isVegetarian":true,"description":"Cool curd rice with tempering.","image": "https://c.ndtvimg.com/2023-12/9r0mgf1_curd-rice_625x300_28_December_23.jpg?im=FaceCrop,algorithm=dnn,width=1200,height=675","available":true},
+      {"id":"141529_m6","name":"Coconut Rice","price":120,"category":"Sides","isVegetarian":true,"description":"Flavored rice with coconut.","image": "https://www.blog.123coimbatore.com/uploads/ckeditor-files/coconut-milk-recipe.jpg","available":true},
+      {"id":"141529_m7","name":"Masala Vadai","price":65,"category":"Starters","isVegetarian":true,"description":"Spiced lentil fritters.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzt7qh_KdRD7VjDWAHRTAUPQq5KcxYjdFoeg&s","available":true},
+      {"id":"141529_m8","name":"Rava Dosa","price":130,"category":"Mains","isVegetarian":true,"description":"Crispy rava dosa.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMSzd1qMKf9eiOBk0NpWofWqSpLScqTP8jqQ&s","available":true},
+      {"id":"141529_m9","name":"Filter Coffee","price":45,"category":"Beverages","isVegetarian":true,"description":"Traditional filter coffee.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6ONZ6GMjvbk-U0ulDTvTz9O36Ni_5YUbViQ&s","available":true},
+      {"id":"141529_m10","name":"Sweet Pongal","price":95,"category":"Desserts","isVegetarian":true,"description":"Ghee-rich sweet pongal.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZL-s0Ns8UXDp6bWNU5ARYjeMT95ONd2B4iw&s","available":true},
+      {"id":"141529_m11","name":"Chapati & Veg Curry","price":120,"category":"Mains","isVegetarian":true,"description":"Soft chapati with veg curry.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/q3mstt65m2yxajq9wirc","available":true},
+      {"id":"141529_m12","name":"Masala Upma","price":80,"category":"Breakfast","isVegetarian":true,"description":"Spicy upma tossed with veggies.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq3DxYs8GirmtXTLepKMGC4ED6Wr_tk_wYrg&s","available":true}
+    ]
+  },
+  "eighth": {
+    "id": "66443",
+    "name": "Eaters Stop",
+    "cuisines": ["Biryani","Chinese","South Indian","Tandoor","Lebanese"],
+    "menuItems": [
+      {"id":"66443_m1","name":"Chicken Biryani","price":240,"category":"Mains","isVegetarian":false,"description":"Signature chicken biryani with raita.","image": "https://img.lovepik.com/photo/48036/8693.jpg_wh300.jpg","available":true},
+      {"id":"66443_m2","name":"Veg Biryani","price":180,"category":"Mains","isVegetarian":true,"description":"Flavorful veg biryani.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqMIIkbatLexDK8A-bUW58OcxbbopO41lkxQ&s","available":true},
+      {"id":"66443_m3","name":"Chicken Shawarma Roll","price":160,"category":"Mains","isVegetarian":false,"description":"Lebanese-style shawarma roll.","image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/RX_THUMBNAIL/IMAGES/VENDOR/2025/8/11/6f9f9370-48c6-4da6-9f6e-22779e5381b1_1171243.jpg","available":true},
+      {"id":"66443_m4","name":"Paneer Tikka","price":180,"category":"Starters","isVegetarian":true,"description":"Tandoor-roasted paneer cubes.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVrBn_rtcjmiRJalKnxNhK2IxXE_WyJmNocQ&s","available":true},
+      {"id":"66443_m5","name":"Hakka Noodles","price":130,"category":"Mains","isVegetarian":true,"description":"Stir-fried noodles with veggies.","image": "https://i.timesnowhindi.com/stories/hakka-noodles.jpg?tr=w-400,h-300,fo-auto","available":true},
+      {"id":"66443_m6","name":"Chicken 65","price":200,"category":"Starters","isVegetarian":false,"description":"Spicy fried chicken starter.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxO0EqVu7Gyqjhux3Hty-eKALSjt9dJ5hEoA&s","available":true},
+      {"id":"66443_m7","name":"Garlic Naan","price":45,"category":"Sides","isVegetarian":true,"description":"Soft naan with garlic butter.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC6S1zmkAY8EqpkgoEk6o0im2B9qNt1affRg&s","available":true},
+      {"id":"66443_m8","name":"Falafel Plate","price":150,"category":"Mains","isVegetarian":true,"description":"Crispy falafel with salad and hummus.","image": "https://donairmapleridge.ca/wp-content/uploads/2020/07/Donair-Surrey-Mr-Greek-Donair-Mixed-Plate-400x300.jpg","available":true},
+      {"id":"66443_m9","name":"Schezwan Fried Rice","price":160,"category":"Mains","isVegetarian":true,"description":"Spicy schezwan fried rice.","image": "https://media-assets.swiggy.com/swiggy/image/upload/f_auto,q_auto,fl_lossy/RX_THUMBNAIL/IMAGES/VENDOR/2024/5/18/234a86d9-5e7d-46c4-b7ef-725c1fffb360_888396.jpg","available":true},
+      {"id":"66443_m10","name":"Raita","price":50,"category":"Sides","isVegetarian":true,"description":"Cooling yogurt accompaniment.","image": "https://i.timesnowhindi.com/stories/raita_recipe.jpg?tr=w-400,h-300,fo-auto","available":true},
+      {"id":"66443_m11","name":"Gulab Jamun","price":65,"category":"Desserts","isVegetarian":true,"description":"Sweet syrupy dumplings.","image": "https://5.imimg.com/data5/NJ/RG/MY-42252060/special-gulab-jamauns-500x500.jpg","available":true},
+      {"id":"66443_m12","name":"Mixed Grill Platter","price":820,"category":"Mains","isVegetarian":false,"description":"Assorted tandoor grill selection.","image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp5XL4TW3Wza0FiOdyiU-lTbli3Trng9odJA&s","available":true}
+    ]
+  }
+}
